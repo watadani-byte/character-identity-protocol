@@ -60,6 +60,10 @@ The shortest accurate summary is:
 
 **CIP governs whether a probabilistic output remains adoptable under identity, brand-code, and rights-control constraints.**
 
+## Paid Edition Note
+
+Note (2026-12-05): A paid edition of CIP/PAL is planned. Materials already published in this repository remain available under CC BY 4.0, except docs/schemas/, which remains all rights reserved. The paid edition will be a separate offering; the recursive self-improvement mechanism is reserved for it and is not part of the public edition. No price or release date has been set.
+
 -----
 
 > This repository is under active documentation development.
